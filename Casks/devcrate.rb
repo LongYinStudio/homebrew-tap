@@ -1,7 +1,7 @@
 cask "devcrate" do
-  version "0.4.0"
+  version "0.5.0"
 
-  sha256 "d90420eaf9da9f94ece8ebefc09e9d8a339d354abf51e26a5ce5e093203fba32"
+  sha256 "45cfd43543f2cac22adae0dbf7084898fb12f5324d4c0ed0fe8d72551c4f0888"
 
   url "https://github.com/LongYinStudio/DevCrate/releases/download/v#{version}/devcrate_#{version}_universal.dmg"
 
